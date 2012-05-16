@@ -7,7 +7,7 @@ The project facilitates exposition and comparison of approaches and techniques o
 ## Pages
 * Project page: [Current](https://github.com/grammarware/slps) (at GitHub), [Legacy](https://sourceforge.net/projects/slps) (at SourceForge)
 * [Subversion repository](http://slps.svn.sourceforge.net/viewvc/slps/); [git commits](https://github.com/grammarware/slps/commits/master)
-* [XBGF] Language Manual
+* [XBGF][XBGF] Language Manual
 * SLPS Grammar [Zoo] (Ada, C, C++, C#, Java, Modula, …)
 * SLPS Grammar [Tank] (BNF, EBNF, FL, TESCOL, …)
 * [TestMatch project](http://slps.sourceforge.net/testmatch/) (comparing languages based on parsing generated test data)

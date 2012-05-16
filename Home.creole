@@ -5,8 +5,8 @@
 The project facilitates exposition and comparison of approaches and techniques on language processing in a way that is relevant for CS students, teachers, scientists, engineers and practitioners.
 
 === Pages
-* Project page: [[https://github.com/grammarware/slps|Current]] (at GitHub), [[https://sourceforge.net/projects/slps|Legacy]] (at SourceForge)
-* [[http://slps.svn.sourceforge.net/viewvc/slps/|Subversion repository]]; [[https://github.com/grammarware/slps/commits/master|git commits]]
+* Project page: [[Current|https://github.com/grammarware/slps]] (at GitHub), [[Legacy|https://sourceforge.net/projects/slps]] (at SourceForge)
+* [[Subversion repository|http://slps.svn.sourceforge.net/viewvc/slps/]]; [[https://github.com/grammarware/slps/commits/master|git commits]]
 * [[XBGF|XBGF] Language Manual]]
 * [[Zoo|SLPS Grammar Zoo]] (Ada, C, C++, C#, Java, Modula, …)
 * [[Tank|SLPS Grammar Tank]] (BNF, EBNF, FL, TESCOL, …)

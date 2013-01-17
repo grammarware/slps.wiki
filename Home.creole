@@ -1,2 +1,0 @@
-{{http://grammarware.net/images/slps-small.png|SLPS}}
-→ [[Software Language Processing Suite|http://grammarware.github.com/]] ←

@@ -54,4 +54,4 @@ The auxiliary nonterminal symbol is gone, as is the chain production:
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)
-* [Vadim Zaytsev (@grammarware)](http://github.com/grammarware)
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)

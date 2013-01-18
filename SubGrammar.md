@@ -8,4 +8,4 @@ It has been implemented in [[Rascal]], [[Python]] and as a [[commmand line tool]
 * [`shared/rascal/src/mutate/Subgrammar.rsc`](../blob/master/shared/rascal/src/mutate/Subgrammar.rsc)
 
 ## Contributors
-* [Vadim Zaytsev (@grammarware)](http://github.com/grammarware)
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)

@@ -10,3 +10,8 @@ For command line, there are differently verbose versions called `gdt`, `gdts` an
 * [`shared/python/diffShort.py`](../blob/master/shared/python/diffShort.py)
 * [`shared/rascal/src/diff/GDT.rsc`](../blob/master/shared/rascal/src/diff/GDT.rsc)
 
+
+## Contributors
+* [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)
+

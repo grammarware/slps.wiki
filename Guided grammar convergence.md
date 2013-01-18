@@ -9,4 +9,4 @@ TODO
 * [_The Grammar Hammer of 2012_](http://arxiv.org/abs/1212.4446) — at CoRR (§3.1)
 
 ## Contributors
-* [Vadim Zaytsev (@grammarware)](http://github.com/grammarware)
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)

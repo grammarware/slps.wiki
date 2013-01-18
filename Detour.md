@@ -28,6 +28,6 @@ detour(
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)
-* [Vadim Zaytsev (@grammarware)](http://github.com/grammarware)
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)
 
 

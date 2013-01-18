@@ -5,3 +5,7 @@ TODO
 
 ## See also
 * Clone is a part of [[XBGF]]
+
+## Contributors
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)
+

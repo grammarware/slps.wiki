@@ -3,3 +3,7 @@ A tool to generate a minimalistic [[pretty-printer]] in Rascal, if the [[ADT|Alg
 ## Relevant files
 * [`shared/rascal/src/metarascal/ADT2PP.rsc`](../blob/master/shared/rascal/src/metarascal/ADT2PP.rsc)
 
+
+## Contributors
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)
+

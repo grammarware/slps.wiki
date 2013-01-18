@@ -14,3 +14,8 @@ define:
 
 ## See also
 * Extract is a part of [[XBGF]]
+
+## Contributors
+* [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)
+

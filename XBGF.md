@@ -46,4 +46,4 @@ Disciplined grammar adaptation. In order to adapt the baseline grammar to the wo
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)
-* [Vadim Zaytsev (@grammarware)](http://github.com/grammarware)
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)

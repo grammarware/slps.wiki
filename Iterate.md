@@ -5,3 +5,7 @@ The reverse of [[RAssoc]]/[[LAssoc]].
 
 ## See also
 * Iterate is a part of [[XBGF]]
+
+## Contributors
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)
+

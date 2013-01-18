@@ -4,3 +4,7 @@
 ## Related publications
 * [_Negotiated Grammar Transformation_](http://grammarware.net/writes/#Negotiated2012) — at **XM 2013**
 
+
+## Contributors
+* [Vadim Zaytsev (@grammarware)](https://github.com/grammarware)
+

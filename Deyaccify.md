@@ -54,6 +54,8 @@ foo:
 * [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 * [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
 * [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
+* [`shared/rascal/src/mutate/DeYaccify.rsc`](../blob/master/shared/rascal/src/mutate/DeYaccify.rsc)
+* [`shared/rascal/src/transform/library/Yacc.rsc`](../blob/master/shared/rascal/src/transform/library/Yacc.rsc)
 
 ## See also
 * Extract is a part of [[XBGF]]

@@ -76,6 +76,7 @@ The selectors and anonymize commands are necessary because otherwise the choice 
 * [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 * [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
 * [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
+* [`shared/rascal/src/transform/library/Massage.rsc`](../blob/master/shared/rascal/src/transform/library/Massage.rsc)
 
 ## See also
 * Extract is a part of [[XBGF]]

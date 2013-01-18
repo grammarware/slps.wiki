@@ -42,7 +42,7 @@ they are converted to labels:
 * [`shared/rascal/src/transform/library/Intermittent.rsc`](../blob/master/shared/rascal/src/transform/library/Intermittent.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Vertical is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

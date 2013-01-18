@@ -40,7 +40,7 @@ Will look like this:
 * [`shared/rascal/src/transform/library/Associativity.rsc`](../blob/master/shared/rascal/src/transform/library/Associativity.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* LAssoc is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

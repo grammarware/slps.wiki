@@ -49,7 +49,7 @@ b:
 * [`shared/rascal/src/transform/library/Folding.rsc`](../blob/master/shared/rascal/src/transform/library/Folding.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Downgrade is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

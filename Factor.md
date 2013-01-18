@@ -50,7 +50,7 @@ a:
 * [`shared/rascal/src/transform/library/Factoring.rsc`](../blob/master/shared/rascal/src/transform/library/Factoring.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Factor is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

@@ -41,7 +41,7 @@ a:
 * [`shared/rascal/src/transform/library/Brutal.rsc`](../blob/master/shared/rascal/src/transform/library/Brutal.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Replace is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

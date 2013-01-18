@@ -79,7 +79,7 @@ The selectors and anonymize commands are necessary because otherwise the choice 
 * [`shared/rascal/src/transform/library/Massage.rsc`](../blob/master/shared/rascal/src/transform/library/Massage.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Massage is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

@@ -43,7 +43,7 @@ The result will look like this:
 * [`shared/rascal/src/transform/library/Width.rsc`](../blob/master/shared/rascal/src/transform/library/Width.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Widen is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

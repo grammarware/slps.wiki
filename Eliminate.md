@@ -36,7 +36,7 @@ expr:
 * [`shared/rascal/src/transform/library/Productions.rsc`](../blob/master/shared/rascal/src/transform/library/Productions.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Eliminate is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

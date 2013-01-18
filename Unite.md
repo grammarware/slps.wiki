@@ -42,7 +42,7 @@ foo:
 * [`shared/rascal/src/transform/library/Nonterminals.rsc`](../blob/master/shared/rascal/src/transform/library/Nonterminals.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Unite is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

@@ -13,7 +13,7 @@ reroot:
 * [`shared/rascal/src/transform/library/Nonterminals.rsc`](../blob/master/shared/rascal/src/transform/library/Nonterminals.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Reroot is a part of [[XBGF]]
 
 
 ## Contributors

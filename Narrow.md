@@ -45,7 +45,7 @@ program:
 * [`shared/rascal/src/transform/library/Width.rsc`](../blob/master/shared/rascal/src/transform/library/Width.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Narrow is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

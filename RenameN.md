@@ -42,7 +42,7 @@ Will look like this:
 * [`shared/rascal/src/transform/library/Nonterminals.rsc`](../blob/master/shared/rascal/src/transform/library/Nonterminals.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* RenameN is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

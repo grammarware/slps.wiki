@@ -37,7 +37,7 @@ foo:
 * [`shared/rascal/src/transform/library/Sequential.rsc`](../blob/master/shared/rascal/src/transform/library/Sequential.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Disappear is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

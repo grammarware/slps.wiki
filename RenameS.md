@@ -44,7 +44,7 @@ Will look like this:
 * [`shared/rascal/src/transform/library/Labels.rsc`](../blob/master/shared/rascal/src/transform/library/Labels.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* RenameS is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

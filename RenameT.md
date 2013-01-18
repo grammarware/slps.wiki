@@ -35,7 +35,7 @@ x:
 * [`shared/rascal/src/transform/library/Terminals.rsc`](../blob/master/shared/rascal/src/transform/library/Terminals.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* RenameT is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

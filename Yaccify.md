@@ -67,7 +67,7 @@ foo:
 * [`shared/rascal/src/transform/library/Yacc.rsc`](../blob/master/shared/rascal/src/transform/library/Yacc.rsc)
 
 ## See also
-* Extract is a part of [[XBGF]]
+* Yaccify is a part of [[XBGF]]
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

@@ -1,0 +1,15 @@
+Two nonterminals are merged, if their definitions are identical.
+
+### Syntax
+```
+equate:
+        align::nonterminal with::nonterminal
+```
+
+## Relevant files
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
+* [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
+* [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
+
+## See also
+* Extract is a part of [[XBGF]]

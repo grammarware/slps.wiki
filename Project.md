@@ -1,0 +1,39 @@
+The argument production defines the intended result of the transformation — a production that has fewer components in the sequential composition, when compared to the corresponding production in the input grammar with the same defined nonterminal and the same label, if any.
+
+### Syntax
+```
+project:
+        marked-production
+```
+
+### Example
+Given the input:
+
+```
+a:
+        b c d
+```
+
+After using this transformation:
+
+```
+project(
+ a:
+        b <c> d
+);
+```
+
+Will look like this:
+
+```
+a:
+        b d
+```
+
+## Relevant files
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
+* [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
+* [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
+
+## See also
+* Extract is a part of [[XBGF]]

@@ -1,0 +1,15 @@
+This operator allows to undefine a nonterminal, i.e., remove all its production rules. The nonterminal must have using occurrences elsewhere than just in its own definition. If there are no such using occurrences, then the less disruptive [[eliminate]] operator is to be used.
+
+### Syntax
+```
+undefine:
+        nonterminal+
+```
+
+## Relevant files
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
+* [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
+* [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
+
+## See also
+* Extract is a part of [[XBGF]]

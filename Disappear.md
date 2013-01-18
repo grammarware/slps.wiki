@@ -1,0 +1,39 @@
+This operator behaves like [[project]], but only allows for nillable elements (optional, star) to disappear.
+
+### Syntax
+```
+disappear:
+        marked-production
+```
+
+### Example
+Given the input:
+
+```
+foo:
+        bar wez* qux
+```
+
+After using this transformation:
+
+```
+disappear(
+ foo:
+        bar <wez*> qux
+);
+```
+
+The result will look like this:
+
+```
+foo:
+        bar qux
+```
+
+## Relevant files
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
+* [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
+* [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
+
+## See also
+* Extract is a part of [[XBGF]]

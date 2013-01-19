@@ -73,10 +73,10 @@ foo:
 The selectors and anonymize commands are necessary because otherwise the choice of two epsilons would be removed automatically during the normalisation phase. The rest of distributivity laws are expressed quite similarly to this example.
 
 ## Relevant files
-* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 * [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
 * [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
 * [`shared/rascal/src/transform/library/Massage.rsc`](../blob/master/shared/rascal/src/transform/library/Massage.rsc)
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 
 ## See also
 * Massage is a part of [[XBGF]]

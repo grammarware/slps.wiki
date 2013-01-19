@@ -1,5 +1,6 @@
 ## Relevant files
 * [`shared/generators/casexbgf`](../blob/master/shared/generators/casexbgf)
+* [`shared/prolog/cli/casexbgf.pro`](../blob/master/shared/prolog/cli/casexbgf.pro)
 
 
 ## Contributors

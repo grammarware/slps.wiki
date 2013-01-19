@@ -7,10 +7,9 @@ equate:
 ```
 
 ## Relevant files
-* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 * [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
-* [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
 * [`shared/rascal/src/transform/library/Nonterminals.rsc`](../blob/master/shared/rascal/src/transform/library/Nonterminals.rsc)
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 
 ## See also
 * Equate is a part of [[XBGF]]

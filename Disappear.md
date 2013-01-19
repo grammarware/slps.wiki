@@ -31,10 +31,9 @@ foo:
 ```
 
 ## Relevant files
-* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 * [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
-* [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
 * [`shared/rascal/src/transform/library/Sequential.rsc`](../blob/master/shared/rascal/src/transform/library/Sequential.rsc)
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 
 ## See also
 * Disappear is a part of [[XBGF]]

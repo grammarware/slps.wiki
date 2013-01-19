@@ -1,4 +1,6 @@
 ## Relevant files
+* [`shared/prolog/cli/xsd2bgf.pro`](../blob/master/shared/prolog/cli/xsd2bgf.pro)
+* [`shared/prolog/xsd2bgf.pro`](../blob/master/shared/prolog/xsd2bgf.pro)
 * [`shared/tools/xsd2bgf`](../blob/master/shared/tools/xsd2bgf)
 
 

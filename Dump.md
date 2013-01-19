@@ -9,8 +9,8 @@ dump:
 ```
 
 ## Relevant files
-* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 * [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
+* [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 
 ## See also
 * Dump is a part of [[XBGF]]

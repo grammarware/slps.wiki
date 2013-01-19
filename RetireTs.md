@@ -1,5 +1,8 @@
 ## Relevant files
 * [`shared/generators/striptxbgf`](../blob/master/shared/generators/striptxbgf)
+* [`shared/prolog/cli/striptxbgf.pro`](../blob/master/shared/prolog/cli/striptxbgf.pro)
+* [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
+* [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
 
 
 ## Contributors

@@ -1,4 +1,5 @@
 ## Relevant files
+* [`shared/prolog/cli/appendxbgf.pro`](../blob/master/shared/prolog/cli/appendxbgf.pro)
 * [`shared/tools/appendxbgf`](../blob/master/shared/tools/appendxbgf)
 
 

@@ -5,22 +5,22 @@ It has been implemented in [[Rascal]], [[Prolog]], [[XSD]] and as a [[commmand l
 ## Design goals
 
 * **[[Grammar recovery]].** In order to recover a working grammar from a real grammar artifact one needs to perform various activities such as grammar extraction, grammar beautification, deyaccification, error fixing, etc,—all of them are present in XBGF.
-* **[[Grammar convergence]].** An infrastructure for grammar convergence (see Chapter 4) contains three essential parts: grammar extractors, a grammar comparator and a grammar transformer. The latter component is needed for changing the source grammars so that they become structurally identical at the convergence point. XBGF suite can be used as a framework for programmable grammar transformations, it provides all the required expressive power.
-* **[[Language documentation]].** It is possible and quite expected that the grammar that is shown in the language standard, programmer's manual or any similar document is not exactly the same as the one used for creating a compiler. For instance, Java Language Specification includes two grammars, each one created and maintained manually and separately. A transformation suite can be useful in such a case since it helps to generate one of the versions (perhaps the more reader-friendly one) from the other automatically, both making their relationship more explicit and reducing maintenance effort and increasing reliability.
+* **[[Grammar convergence]].** An infrastructure for grammar convergence contains three essential parts: grammar extractors, a grammar comparator and a grammar transformer. The latter component is needed for changing the source grammars so that they become structurally identical at the convergence point. XBGF suite can be used as a framework for programmable grammar transformations, it provides all the required expressive power.
+* **[[Language documentation]].** It is possible and quite expected that the grammar that is shown in the language standard, programmer's manual or any similar document is not exactly the same as the one used for creating a compiler. For instance, each [[Java Language Specification]] includes two grammars, each one created and maintained manually and separately. A transformation suite can be useful in such a case since it helps to generate one of the versions (perhaps the more reader-friendly one) from the other automatically, both making their relationship more explicit and reducing maintenance effort and increasing reliability.
 * **[[Language evolution]].** A language rarely stays as it was developed on its first day. If any language is being used in practice for some time, new constructs are added to it to respond to the needs of the end users (programmers). XBGF suite has multiple operators for expressing language extensions and revisions, they can be used to document the changes between versions and dialects of the language.
 * **[[Language design]].** DSL design is not a rare activity nowadays, and it is quite common to develop the language gradually, regularly synchronising with the needs and knowledge of domain experts. XBGF suite allows to document these steps as transformation steps departing from the base-line grammar or even an empty grammar and finally reaching the language ready to be deployed.
-Disciplined grammar adaptation. In order to adapt the baseline grammar to the working circumstances one needs it to work in, it is useful to have a good support for grammar transformations. XBGF can be used to converge differently adapted grammars or as a standalone tool for applying grammar adaptation steps.
+* **[[Disciplined grammar adaptation]].** In order to adapt the baseline grammar to the working circumstances one needs it to work in, it is useful to have a good support for grammar transformations. XBGF can be used to converge differently adapted grammars or as a standalone tool for applying grammar adaptation steps.
 
 ## Operator list
 * Folding and unfolding transformations: [[unfold]], [[fold]], [[inline]], [[extract]], [[abridge]], [[detour]], [[unchain]], [[chain]]
-* Other refactoring transformations: [[massage]], [[distribute]], [[factor]], [[deyaccify]], [[yaccify]], [[eliminate]], [[introduce]], [[import]], [[vertical]], [[horizontal]], [[rassoc]], [[lassoc]], [[equate]]
-* Language increasing transformations: [[add]], [[appear]], [[widen]], [[upgrade]], [[unite]]
-* Language decreasing transformations: [[remove]], [[disappear]], [[narrow]], [[downgrade]]
+* Other refactoring transformations: [[massage]], [[distribute]], [[factor]], [[deyaccify]], [[yaccify]], [[eliminate]], [[introduce]], [[importG]], [[vertical]], [[horizontal]], [[rassoc]], [[lassoc]], [[equate]], [[clone]], [[concatT]], [[splitT]]
+* Language increasing transformations: [[addV]], [[addH]], [[appear]], [[widen]], [[upgrade]], [[unite]]
+* Language decreasing transformations: [[removeV]], [[removeH]], [[disappear]], [[narrow]], [[downgrade]]
 * Refactorings in term-oriented semantics: [[abstractize]], [[concretize]], [[permute]]
-* Semantics revising transformations: [[define]], [[undefine]], [[redefine]], [[inject]], [[project]], [[replace]]
+* Semantics revising transformations: [[define]], [[undefine]], [[redefine]], [[inject]], [[project]], [[replace]], [[splitN]]
 * Decorative transformations: [[designate]], [[unlabel]], [[deanonymize]], [[anonymize]]
 * Renaming transformations: [[renameL]], [[renameN]], [[renameS]], [[renameT]]
-* Miscellaneous: [[dump]], [[reroot]]
+* Miscellaneous: [[dump]], [[reroot]], [[bypass]]
 
 ## Relevant files
 * [`shared/prolog/cli/xbgf.pro`](../blob/master/shared/prolog/cli/xbgf.pro)

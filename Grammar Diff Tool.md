@@ -9,6 +9,7 @@ For command line, there are differently verbose versions called `gdt`, `gdts` an
 * [`shared/prolog/cli/gdt.pro`](../blob/master/shared/prolog/cli/gdt.pro)
 * [`shared/python/diffShort.py`](../blob/master/shared/python/diffShort.py)
 * [`shared/rascal/src/diff/GDT.rsc`](../blob/master/shared/rascal/src/diff/GDT.rsc)
+* [`shared/tools/nigdt`](../blob/master/shared/tools/nigdt)
 
 
 ## Contributors

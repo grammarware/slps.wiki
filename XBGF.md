@@ -27,6 +27,7 @@ Disciplined grammar adaptation. In order to adapt the baseline grammar to the wo
 * [`shared/xsd/xbgf.xsd`](../blob/master/shared/xsd/xbgf.xsd)
 * [`shared/prolog/cli/xbgf.pro`](../blob/master/shared/prolog/cli/xbgf.pro)
 * [`shared/rascal/src/transform/XBGF.rsc`](../blob/master/shared/rascal/src/transform/XBGF.rsc)
+* [`shared/rascal/src/syntax/XBGF.rsc`](../blob/master/shared/rascal/src/syntax/XBGF.rsc)
 
 ## Related publications
 * [_BGF transformation operator suite v.1.0_](http://slps.github.com/xbgf) — core reference manual

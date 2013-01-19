@@ -1,23 +1,23 @@
-|**Concepts, languages, techniques**|**Tools, libraries, functions**|**Transformation operators**|   **Grammar mutations**    |
+|**Concepts, languages, techniques**|**Tools, libraries, functions**|**Transformation operators**|**Grammar mutations**|
 |-----------------------------------|-------------------------------|----------------------------|----------------------------|
 |    [[ANF|Abstract Normal Form]]   |         [[ANTLR2BGF]]         |        [[abridge]]         |[[ANF|Abstract Normal Form]]|
-|              [[BGF]]              |         [[AppendXBGF]]        |      [[abstractize]]       |          [[AllD]]          |
-|              [[BTF]]              |         [[AsFix2BTF]]         |          [[addH]]          |         [[AllDV]]          |
-|              [[EDD]]              |          [[BGF2BNF]]          |          [[addV]]          |       [[AllDeyacc]]        |
-|             [[EXBGF]]             |          [[BGF2DMS]]          |       [[anonymize]]        |          [[AllH]]          |
-|       [[Factorial Language]]      |          [[BGF2HTML]]         |         [[appear]]         |          [[AllV]]          |
-|  [[Java Language Specification]]  |         [[BGF2Rascal]]        |         [[bypass]]         |     [[Enforce naming]]     |
-|              [[LCF]]              |          [[BGF2SDF]]          |         [[chain]]          |         [[FoldG]]          |
-|              [[LCI]]              |          [[BGF2TXL]]          |        [[concatT]]         |     [[Inline chains]]      |
-|              [[LDF]]              |          [[BGF2TeX]]          |       [[concretize]]       |       [[Reroot2top]]       |
-|             [[MegaL]]             |          [[BGF2dot]]          |      [[deanonymize]]       |   [[Retire iterations]]    |
-|             [[Prolog]]            |           [[BGFlc]]           |         [[define]]         |      [[Retire lazy]]       |
-|             [[Rascal]]            |          [[BGFover]]          |       [[designate]]        |    [[Retire seplists]]     |
-|              [[XBGF]]             |           [[BGFpp]]           |         [[detour]]         |       [[Retire top]]       |
-|              [[XLDF]]             |        [[BGFreformat]]        |       [[deyaccify]]        |        [[RetireLs]]        |
-|              [[XML]]              |          [[BTF2BGF]]          |       [[disappear]]        |        [[RetireSs]]        |
-|              [[XSD]]              |          [[BTF2src]]          |       [[distribute]]       |        [[RetireTs]]        |
-|              [[ΞBGF]]             |      [[BuildTestSetXml]]      |       [[downgrade]]        |       [[SubGrammar]]       |
+|              [[BGF]]              |         [[AppendXBGF]]        |      [[abstractize]]       |       [[AllDeyacc]]        |
+|              [[BTF]]              |         [[AsFix2BTF]]         |          [[addH]]          |     [[DistributeAll]]      |
+|              [[EDD]]              |          [[BGF2BNF]]          |          [[addV]]          |         [[FoldG]]          |
+|             [[EXBGF]]             |          [[BGF2DMS]]          |       [[anonymize]]        |     [[HorizontalAll]]      |
+|       [[Factorial Language]]      |          [[BGF2HTML]]         |         [[appear]]         |       [[RenameAll]]        |
+|  [[Java Language Specification]]  |         [[BGF2Rascal]]        |         [[bypass]]         |       [[Reroot2top]]       |
+|              [[LCF]]              |          [[BGF2SDF]]          |         [[chain]]          |   [[Retire iterations]]    |
+|              [[LCI]]              |          [[BGF2TXL]]          |        [[concatT]]         |      [[Retire lazy]]       |
+|              [[LDF]]              |          [[BGF2TeX]]          |       [[concretize]]       |    [[Retire seplists]]     |
+|             [[MegaL]]             |          [[BGF2dot]]          |      [[deanonymize]]       |       [[Retire top]]       |
+|             [[Prolog]]            |           [[BGFlc]]           |         [[define]]         |        [[RetireLs]]        |
+|             [[Rascal]]            |          [[BGFover]]          |       [[designate]]        |        [[RetireSs]]        |
+|              [[XBGF]]             |           [[BGFpp]]           |         [[detour]]         |        [[RetireTs]]        |
+|              [[XLDF]]             |        [[BGFreformat]]        |       [[deyaccify]]        |       [[SubGrammar]]       |
+|              [[XML]]              |          [[BTF2BGF]]          |       [[disappear]]        |       [[UnchainAll]]       |
+|              [[XSD]]              |          [[BTF2src]]          |       [[distribute]]       |      [[VerticalAll]]       |
+|             [[ΞBGF]]             |      [[BuildTestSetXml]]      |       [[downgrade]]        | [[VerticalDistributeAll]]  |
 |                                   |            [[CBGF]]           |          [[dump]]          |                            |
 |                                   |           [[CBGF2]]           |       [[eliminate]]        |                            |
 |                                   |         [[CBGF2CBNF]]         |         [[equate]]         |                            |

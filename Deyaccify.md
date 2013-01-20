@@ -57,6 +57,7 @@ foo:
 
 ## See also
 * Deyaccify is a part of [[XBGF]]
+* [[DeyaccifyAll]] is a grammar mutation with similar semantics (for more aggressive manipulation)
 
 ## Contributors
 * [Ralf Lämmel (@rlaemmel)](https://github.com/rlaemmel)

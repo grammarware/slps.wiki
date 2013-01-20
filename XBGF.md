@@ -13,7 +13,7 @@ It has been implemented in [[Rascal]], [[Prolog]], [[XSD]] and as a [[commmand l
 
 ## Operator list
 * Folding and unfolding transformations: [[unfold]], [[fold]], [[inline]], [[extract]], [[abridge]], [[detour]], [[unchain]], [[chain]]
-* Other refactoring transformations: [[massage]], [[distribute]], [[factor]], [[deyaccify]], [[yaccify]], [[eliminate]], [[introduce]], [[importG]], [[vertical]], [[horizontal]], [[rassoc]], [[lassoc]], [[equate]], [[clone]], [[concatT]], [[splitT]]
+* Other refactoring transformations: [[massage]], [[distribute]], [[factor]], [[deyaccify]], [[yaccify]], [[eliminate]], [[introduce]], [[importG]], [[vertical]], [[horizontal]], [[rassoc]], [[lassoc]], [[iterate]], [[equate]], [[clone]], [[concatT]], [[splitT]]
 * Language increasing transformations: [[addV]], [[addH]], [[appear]], [[widen]], [[upgrade]], [[unite]]
 * Language decreasing transformations: [[removeV]], [[removeH]], [[disappear]], [[narrow]], [[downgrade]]
 * Refactorings in term-oriented semantics: [[abstractize]], [[concretize]], [[permute]]

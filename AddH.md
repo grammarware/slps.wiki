@@ -1,6 +1,6 @@
 Horizontal addition looks inside productions: it adds any marked part of an internal choice by either introducing one or enhancing the existing one. This allows to skip pre-transformational [[vertical]] and post-transformational [[horizontal]] steps for productions with a top-level choice, which is the most common use of this transformation. However, it is useful to have a command at hand that is capable of adding alternatives to any particular place of any grammar production rule.
 
-## Syntax
+### Syntax
 ```
 [horizontal] add:
         marked-production
@@ -8,7 +8,7 @@ Horizontal addition looks inside productions: it adds any marked part of an inte
 
 Markers must denote the new part: i.e., the production rule without the marked part must be present in the grammar, and if it is, the result will contain a production with the marked part instead. Obviously, the markers itself do not end up in the grammar.
 
-## Example
+### Example
 Given the input:
 ```
 N:
@@ -36,7 +36,7 @@ N:
         b
 ```
 
-## Example
+### Example
 Given the input:
 ```
 expr:

@@ -2,7 +2,7 @@ Nonterminal definitions can be extended (“added to”) vertically and horizont
 
 There are two operators that are very similar to the vertical add operator: [[define]] and [[introduce]]. The define operator should be used when an the definition of an undefined nonterminal is added. The introduce operator should be used when a fresh nonterminal is to be defined.
 
-## Syntax
+### Syntax
 ```
 [vertical] add:
         production
@@ -10,7 +10,7 @@ There are two operators that are very similar to the vertical add operator: [[de
 
 Vertical addition operates on the level of productions: it adds one more production for some nonterminal to any number of productions that are already present in the grammar.
 
-## Example
+### Example
 Given the input:
 ```
 expr:

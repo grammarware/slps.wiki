@@ -3,7 +3,8 @@
 It has been implemented in [[Rascal]], [[Python]] and as a [[command line tool]].
 
 ## Relevant files
-* [`shared/rascal/src/mutate/Subgrammar.rsc`](../blob/master/shared/rascal/src/mutate/Subgrammar.rsc)
+* [`shared/rascal/src/mutate/Mutations.rsc`](../blob/master/shared/rascal/src/mutate/Mutations.rsc)
+* [`shared/rascal/src/mutate/SubGrammar.rsc`](../blob/master/shared/rascal/src/mutate/SubGrammar.rsc)
 * [`shared/tools/subgrammar`](../blob/master/shared/tools/subgrammar)
 * [`topics/mutation/subgrammar/subgrammar.py`](../blob/master/topics/mutation/subgrammar/subgrammar.py)
 

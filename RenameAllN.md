@@ -1,4 +1,4 @@
-RenameAll is a [[grammar mutation]] that enforces the use of a particular naming convention for nonterminal symbols. A naming convention is characterised by specifying two parameters: its capitalisation policy and a word separator.
+RenameAllN is a [[grammar mutation]] that enforces the use of a particular naming convention for nonterminal symbols. A naming convention is characterised by specifying two parameters: its capitalisation policy and a word separator.
 
 Possible capitalisation policy:
 * UPPERCASE
@@ -32,12 +32,17 @@ Implements all for capitalisation policies and separators that are:
 Obviously, if the source naming convention is uppercase or lowercase without separators, no multiword names will be detected and processed correctly (advanced dictionary-based methods are required).
 
 ### [[Rascal]]
-Defines an ADT for capitalisation policy and uses any (possibly empty) string as a separator. Contains a universal function, as well as several other pre-encoded functions to use together with the unified `mutate()` function.
+Defines an ADT for capitalisation policy and uses any (possibly empty) string as a separator. Contains a universal function, as well as several other pre-encoded functions to use together with the unified `mutate()` function. For instance, there are:
+
+* `changeDashedUpper2GluedCamelN`
+* `changeDashedLower2GluedCamelN`
+* `changeDashedUpper2GluedMixedN`
+* `changeDashedLower2GluedMixedN`
 
 ## Relevant files
 * [`shared/generators/casexbgf`](../blob/master/shared/generators/casexbgf)
 * [`shared/prolog/cli/casexbgf.pro`](../blob/master/shared/prolog/cli/casexbgf.pro)
-* [`shared/rascal/src/mutate/Namine.rsc`](../blob/master/shared/rascal/src/mutate/Namine.rsc)
+* [`shared/rascal/src/mutate/Naming.rsc`](../blob/master/shared/rascal/src/mutate/Naming.rsc)
 * [`topics/mutation/naming/enforce.py`](../blob/master/topics/mutation/naming/enforce.py)
 
 ## Contributors

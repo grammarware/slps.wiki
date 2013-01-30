@@ -2,6 +2,7 @@
 ![SLPS](http://grammarware.github.com/logos/slps.200.png)
 # [Software Language Processing Suite](http://slps.github.com)
 # Documentation Wiki
+# ([[Statistics]])
 </center>
 
 |**Concepts, languages, techniques**|**Mappers**|**Tools, libraries, functions**|**Transformation operators**|**Grammar mutations**|
@@ -11,26 +12,26 @@
 |              [[BTF]]              |   [[AsFix2BTF]]    |          [[BGFover]]          |          [[addC]]          |     [[DistributeAll]]      |
 |              [[ΞBGF]]             |    [[BGF2BNF]]     |           [[BGFpp]]           |          [[addH]]          |         [[FoldG]]          |
 |              [[EDD]]              |    [[BGF2DMS]]     |        [[BGFreformat]]        |          [[addV]]          |     [[HorizontalAll]]      |
-|             [[EXBGF]]             |    [[BGF2HTML]]    |      [[BuildTestSetXml]]      |       [[anonymize]]        |       [[InlineLazy]]       |
+|             [[EXBGF]]             |    [[BGF2HTML]]    |      [[BuildTestSetXML]]      |       [[anonymize]]        |       [[InlineLazy]]       |
 |       [[Factorial Language]]      |   [[BGF2Rascal]]   |            [[ΞBGF]]           |         [[appear]]         |       [[InlinePlus]]       |
 |      [[Grammar convergence]]      |    [[BGF2SDF]]     |          [[CheckBGF]]         |         [[bypass]]         |      [[LYaccifyAll]]       |
-|      [[Grammar programming]]      |    [[BGF2TXL]]     |          [[CheckBTF]]         |         [[chain]]          |      [[RYaccifyAll]]       |
-|          [[Grammarware]]          |    [[BGF2TeX]]     |         [[CheckXBGF]]         |         [[clone]]          |       [[RenameAllL]]       |
-|   [[Guided grammar convergence]]  |    [[BGF2dot]]     |         [[EXBGFover]]         |        [[concatT]]         |       [[RenameAllN]]       |
-|  [[Java Language Specification]]  |    [[BTF2BGF]]     |        [[ExtractOver]]        |       [[concretize]]       |       [[RenameAllS]]       |
-|              [[LCF]]              |   [[BTF2source]]   |           [[FindH]]           |      [[deanonymize]]       |       [[RenameAllT]]       |
-|              [[LCI]]              |     [[ΞBGF2]]      |            [[GBTF]]           |         [[define]]         |       [[Reroot2top]]       |
-|              [[LDF]]              |   [[ΞBGF2ΞBNF]]    |   [[GDT|Grammar Diff Tool]]   |       [[designate]]        |   [[Retire iterations]]    |
-|             [[MegaL]]             |   [[ΞBGF2XBGF]]    |         [[ImplodeBTF]]        |         [[detour]]         |      [[Retire lazy]]       |
-|        [[Metaprogramming]]        |    [[DCG2BGF]]     |            [[LCI]]            |       [[deyaccify]]        |    [[Retire seplists]]     |
-|   [[Negotiated transformation]]   |   [[EDD2Rascal]]   |         [[LDinclude]]         |       [[disappear]]        |        [[RetireLs]]        |
-|             [[Prolog]]            |   [[EXBGF2XBGF]]   |          [[MergeBGF]]         |       [[distribute]]       |        [[RetireSs]]        |
-|             [[Rascal]]            |   [[Ecore2BGF]]    |          [[NormBGF]]          |       [[downgrade]]        |       [[RetireTop]]        |
-|              [[XBGF]]             |    [[HTML2BGF]]    |          [[PlotBGF]]          |          [[dump]]          |        [[RetireTs]]        |
-|              [[XLDF]]             |    [[Java2BGF]]    |            [[REPP]]           |       [[eliminate]]        |      [[Skeletonise]]       |
-|              [[XML]]              |    [[LDF2BGF]]     |          [[ReadBGF]]          |         [[equate]]         |       [[SubGrammar]]       |
-|              [[XSD]]              |    [[LDF2HTML]]    |          [[ReadBTF]]          |        [[extract]]         |       [[UnchainAll]]       |
-|    [[grammar in a broad sense]]   |    [[LDF2PDF]]     |          [[ReadXBGF]]         |         [[factor]]         |      [[VerticalAll]]       |
+|    [[Grammar in a broad sense]]   |    [[BGF2TXL]]     |          [[CheckBTF]]         |         [[chain]]          |      [[RYaccifyAll]]       |
+|      [[Grammar programming]]      |    [[BGF2TeX]]     |         [[CheckXBGF]]         |         [[clone]]          |       [[RenameAllL]]       |
+|          [[Grammarware]]          |    [[BGF2dot]]     |         [[EXBGFover]]         |        [[concatT]]         |       [[RenameAllN]]       |
+|   [[Guided grammar convergence]]  |    [[BTF2BGF]]     |        [[ExtractOver]]        |       [[concretize]]       |       [[RenameAllS]]       |
+|  [[Java Language Specification]]  |   [[BTF2source]]   |           [[FindH]]           |      [[deanonymize]]       |       [[RenameAllT]]       |
+|              [[LCF]]              |     [[ΞBGF2]]      |            [[GBTF]]           |         [[define]]         |       [[Reroot2top]]       |
+|              [[LCI]]              |   [[ΞBGF2ΞBNF]]    |   [[GDT|Grammar Diff Tool]]   |       [[designate]]        |   [[Retire iterations]]    |
+|              [[LDF]]              |   [[ΞBGF2XBGF]]    |         [[ImplodeBTF]]        |         [[detour]]         |      [[Retire lazy]]       |
+|             [[MegaL]]             |    [[DCG2BGF]]     |            [[LCI]]            |       [[deyaccify]]        |    [[Retire seplists]]     |
+|        [[Metaprogramming]]        |   [[EDD2Rascal]]   |         [[LDinclude]]         |       [[disappear]]        |        [[RetireLs]]        |
+|   [[Negotiated transformation]]   |   [[EXBGF2XBGF]]   |          [[MergeBGF]]         |       [[distribute]]       |        [[RetireSs]]        |
+|             [[Prolog]]            |   [[Ecore2BGF]]    |          [[NormBGF]]          |       [[downgrade]]        |       [[RetireTop]]        |
+|             [[Rascal]]            |    [[HTML2BGF]]    |          [[PlotBGF]]          |          [[dump]]          |        [[RetireTs]]        |
+|              [[XBGF]]             |    [[Java2BGF]]    |            [[REPP]]           |       [[eliminate]]        |      [[Skeletonise]]       |
+|              [[XLDF]]             |    [[LDF2BGF]]     |          [[ReadBGF]]          |         [[equate]]         |       [[SubGrammar]]       |
+|              [[XML]]              |    [[LDF2HTML]]    |          [[ReadBTF]]          |        [[extract]]         |       [[UnchainAll]]       |
+|              [[XSD]]              |    [[LDF2PDF]]     |          [[ReadXBGF]]         |         [[factor]]         |      [[VerticalAll]]       |
 |                                   |    [[LDF2SET]]     |          [[ShowBGF]]          |          [[fold]]          | [[VerticalDistributeAll]]  |
 |                                   |    [[LDF2TEX]]     |           [[ShowG]]           |       [[horizontal]]       |                            |
 |                                   |    [[LLL2BGF]]     |          [[ShowPNF]]          |        [[importG]]         |                            |

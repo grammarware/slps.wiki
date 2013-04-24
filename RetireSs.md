@@ -3,6 +3,7 @@
 * [`shared/prolog/cli/stripsxbgf.pro`](../blob/master/shared/prolog/cli/stripsxbgf.pro)
 * [`shared/prolog/xbgf1.pro`](../blob/master/shared/prolog/xbgf1.pro)
 * [`shared/prolog/xbgf2.pro`](../blob/master/shared/prolog/xbgf2.pro)
+* [`shared/rascal/src/mutate/type2/RetireSs.rsc`](../blob/master/shared/rascal/src/mutate/type2/RetireSs.rsc)
 
 
 ## Contributors

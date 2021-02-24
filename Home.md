@@ -1,13 +1,13 @@
-<center>
 ![SLPS](http://grammarware.github.com/logos/slps.200.png)
+
 # [Software Language Processing Suite](http://slps.github.com)
 # Documentation Wiki
 # ([[Statistics]])
-</center>
+
 
 |**Concepts, languages, techniques**|**Mappers**|**Tools, libraries, functions**|**Transformation operators**|**Grammar mutations**|
 |-----------------------------------|--------------------|-------------------------------|----------------------------|----------------------------|
-|    [[ANF|Abstract Normal Form]]   |     [[ADT2PP]]     |         [[AppendXBGF]]        |        [[abridge]]         |[[ANF|Abstract Normal Form]]|
+|    [[ANF]]   |     [[ADT2PP]]     |         [[AppendXBGF]]        |        [[abridge]]         |[[ANF]]|
 |              [[BGF]]              |   [[ANTLR2BGF]]    |           [[BGFlc]]           |      [[abstractize]]       |       [[AbridgeAll]]       |
 |              [[BTF]]              |   [[AsFix2BTF]]    |          [[BGFover]]          |          [[addC]]          |       [[ChainMixed]]       |
 |              [[ΞBGF]]             |    [[BGF2BNF]]     |           [[BGFpp]]           |          [[addH]]          |       [[ConcatAllT]]       |
@@ -21,7 +21,7 @@
 |   [[Guided grammar convergence]]  |    [[BTF2BGF]]     |        [[ExtractOver]]        |       [[concretize]]       |         [[FoldG]]          |
 |  [[Java Language Specification]]  |   [[BTF2source]]   |           [[FindH]]           |      [[deanonymize]]       |        [[FoldMax]]         |
 |              [[LCF]]              |     [[ΞBGF2]]      |            [[GBTF]]           |         [[define]]         |     [[HorizontalAll]]      |
-|              [[LCI]]              |   [[ΞBGF2ΞBNF]]    |   [[GDT|Grammar Diff Tool]]   |       [[designate]]        |       [[InlineLazy]]       |
+|              [[LCI]]              |   [[ΞBGF2ΞBNF]]    |   [[Grammar Diff Tool]]   |       [[designate]]        |       [[InlineLazy]]       |
 |              [[LDF]]              |   [[ΞBGF2XBGF]]    |         [[ImplodeBTF]]        |         [[detour]]         |       [[InlineMax]]        |
 |             [[MegaL]]             |    [[DCG2BGF]]     |            [[LCI]]            |       [[deyaccify]]        |       [[InlinePlus]]       |
 |        [[Metaprogramming]]        |   [[EDD2Rascal]]   |         [[LDinclude]]         |       [[disappear]]        |      [[InsertLayout]]      |
